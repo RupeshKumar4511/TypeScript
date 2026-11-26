@@ -1,5 +1,6 @@
 "use strict";
 // Generics in TypeScript (Mostly Complicated)
+// In TypeScript, Generics allow us to write reusable, type-safe components, functions, and interfaces that work with multiple data types without losing type information
 // function identity (arg: any){
 //     return arg;
 // }

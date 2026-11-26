@@ -30,3 +30,7 @@ function handleResponse(status:HttpStatus):void{
         console.log("success")
     }
 }
+
+// When we declare a regular enum, TypeScript generates an actual JavaScript object in our compiled bundle. 
+
+// When we add the const modifier, TypeScript removes the enum object completely and replaces every reference with the literal value. 
