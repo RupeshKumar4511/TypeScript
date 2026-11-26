@@ -8,7 +8,7 @@ tsc --version
 
 # To initalize typescript in any project : 
 npm init -y
-npm install --save-dev typescript 
+npm install --save-dev typescript @types/node
 
 # To install typescript configuration : 
 npm tsc --init
@@ -21,5 +21,12 @@ tsc
 
 # Typescript Inference : typescript automatically understood the what is datatype of values assigned to a variable;
 
+# To get the types for the external liabraries
+npm i library
+npm i -D @types/library
+
+
+# To work with nodemon we need to install ts-node
+npm i -D ts-node
 
 ```
