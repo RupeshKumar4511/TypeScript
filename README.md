@@ -11,7 +11,7 @@ npm init -y
 npm install --save-dev typescript @types/node
 
 # To install typescript configuration : 
-npm tsc --init
+npx tsc --init
 
 # Note We need to configure tsconfig.json as our requirement after installing it.
 
